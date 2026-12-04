@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Book</title>
+</head>
+<body>
+    <h1>Delete Book</h1>
+    <h2>Are you sure you want to delete this book?</h2>
+
+    <p>Book Title: {{ book.title }}</p>
+    <p>Author: {{ book.author }}</p>
+
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit">Yes, Delete Book</button>
+    </form>
+
+    <br>
+    <a href="/books/">Cancel</a>
+</body>
+</html>
